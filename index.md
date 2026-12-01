@@ -11,9 +11,9 @@ layout: default
 
 
 ## 📌 Últimos write-ups
+- [HTB Forgotten - LimeSurvey Rogue MySQL Takeover + CVE-2021-44967 Plugin RCE + Dirty Frag Kernel Privesc](/tech-bites/2026-12-01-htb-forgotten/)
 - [HTB Expressway - IKE Aggressive Mode PSK Leak + Offline Cracking + Dirty Frag Kernel Privesc](/tech-bites/2026-11-25-htb-expressway/)
 - [HTB Baby - LDAP Anonymous Credential Leak + Password Spray + Backup Operators VSS NTDS Dump + Pass-the-Hash](/tech-bites/2026-11-24-htb-baby/)
-- [HTB Conversor - XSLT EXSLT File Write + Cron Abuse RCE + MD5 Cracking + CVE-2024-48990 Privesc](/tech-bites/2026-11-23-htb-conversor/)
 - [HTB WingData - Wing FTP Lua RCE + Salted Hash Cracking + tarfile Path Traversal Privesc](/tech-bites/2026-11-16-htb-wingdata/)
 
   [Ver todos los write-ups →](/writeups/)
