@@ -5,6 +5,7 @@ description: "Write-ups de máquinas de Hack The Box"
 ---
 # 📂 Write-ups
 
+- 2026-12-02: [Soulmate](/tech-bites/2026-12-02-htb-soulmate) (CrushFTP Auth Bypass + VFS Takeover + Erlang SSH CVE-2025-32433 Privesc)
 - 2026-12-01: [Forgotten](/tech-bites/2026-12-01-htb-forgotten) (LimeSurvey Rogue MySQL Takeover + CVE-2021-44967 Plugin RCE + Dirty Frag Kernel Privesc)
 - 2026-11-25: [Expressway](/tech-bites/2026-11-25-htb-expressway) (IKE Aggressive Mode PSK Leak + Offline Cracking + Dirty Frag Kernel Privesc)
 - 2026-11-24: [Baby](/tech-bites/2026-11-24-htb-baby) (LDAP Anonymous Credential Leak + Password Spray + Backup Operators VSS NTDS Dump + Pass-the-Hash)
