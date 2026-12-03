@@ -11,9 +11,9 @@ layout: default
 
 
 ## 📌 Últimos write-ups
+- [HTB Lock - Gitea Git History Token Leak + CI/CD RCE + mRemoteNG Decrypt + CVE-2023-49147 Oplock Privesc](/tech-bites/2026-12-03-htb-lock/)
 - [HTB Soulmate - CrushFTP Auth Bypass + VFS Takeover + Erlang SSH CVE-2025-32433 Privesc](/tech-bites/2026-12-02-htb-soulmate/)
 - [HTB Forgotten - LimeSurvey Rogue MySQL Takeover + CVE-2021-44967 Plugin RCE + Dirty Frag Kernel Privesc](/tech-bites/2026-12-01-htb-forgotten/)
-- [HTB Expressway - IKE Aggressive Mode PSK Leak + Offline Cracking + Dirty Frag Kernel Privesc](/tech-bites/2026-11-25-htb-expressway/)
 - [HTB WingData - Wing FTP Lua RCE + Salted Hash Cracking + tarfile Path Traversal Privesc](/tech-bites/2026-11-16-htb-wingdata/)
 
   [Ver todos los write-ups →](/writeups/)
