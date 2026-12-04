@@ -10,4 +10,4 @@ description: "Formación y certificaciones de Ignacio González"
 
 # 📜 Certificaciones
 
-- eJPT (eLearnSecurity Junior Penetration Tester) · INE Security · Diciembre 2026 · Puntuación 95 % · Obtenida ✓
+- [eJPT (eLearnSecurity Junior Penetration Tester)](https://certs.ine.com/8d1b64eb-db28-4f44-bffb-372d24b15225#acc.G7Cs0Tel) · INE Security · Diciembre 2026 · Puntuación 95 % · Obtenida ✓

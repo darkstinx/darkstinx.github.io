@@ -25,6 +25,6 @@ layout: default
 
 ## 🎓 Cursos y 📜 Certificaciones
 - [Introducción al Hacking](https://hack4u.io/certificate/6446-7522-7419-2181)  · Hack4u (S4vitar) · Completado ✓
-- eJPT (eLearnSecurity Junior Penetration Tester) · INE Security · Obtenida ✓
+- [eJPT (eLearnSecurity Junior Penetration Tester)](https://certs.ine.com/8d1b64eb-db28-4f44-bffb-372d24b15225#acc.G7Cs0Tel) · INE Security · Obtenida ✓
   
   [Ver todos los cursos y certificaciones →](/cursos-certificaciones/)
